@@ -1,0 +1,26 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["28262MC5DF.com.cdmbase.pubngo"],
+        "components": [
+          {
+            "/": "/*",
+            "comment": "Matches any URL whose path starts with /"
+          }
+        ]
+      },
+      {
+        "appID": "28262MC5DF.com.cdmbase.pubngo",
+        "paths": ["*"]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": ["28262MC5DF.com.cdmbase.pubngo"]
+  },
+  "webcredentials": {
+    "apps": ["28262MC5DF.com.cdmbase.pubngo"]
+  }
+}

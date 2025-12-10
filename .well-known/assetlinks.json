@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.leadlyft",
+      "sha256_cert_fingerprints": [
+        "CB:9A:58:A2:28:ED:33:BD:92:45:C2:A8:F4:6F:77:F2:CD:6E:B1:53:07:D8:3B:36:21:4D:B1:F2:C0:DD:6C:B5"
+      ]
+    }
+  }
+]
